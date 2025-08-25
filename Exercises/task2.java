@@ -8,3 +8,12 @@ public class task2 {
         String num = reader.nextLine();
 
         int decimal = 0;
+
+        for (int i = 0; i<num.length(); i++){
+            char bit = num.charAt(i);
+            int d = bit - '0';
+            decimal = decimal * 2 + d;
+        }
+    System.out.println("Decimal: " + decimal);
+    }
+}
