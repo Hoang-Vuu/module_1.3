@@ -20,7 +20,7 @@ public class task1 {
         }
         else if (delta == 0){
             double root = -b/2*a;
-            System.out.print("The results are:" + root);
+            System.out.print("The results are: " + root);
         }
         else {
             System.out.print("No real roots");
